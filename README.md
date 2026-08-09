@@ -18,7 +18,7 @@ The system allows users to enter ingredients manually or upload an image contain
 - 🔎 Fuzzy ingredient matching
 - 📊 Risk analysis and results
 - ⚛️ React-based frontend
-- 🐍 FastAPI backend
+- 🐍 python backend
 - 🧠 LightGBM machine-learning model
 - 📱 User-friendly interface
 
@@ -80,7 +80,7 @@ Development Tools
     Visual Studio Code
     Git
     GitHub
-    
+
 *PRoject structure
 
 AIIAS/
