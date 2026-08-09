@@ -1,16 +1,113 @@
-# React + Vite
+# AIIAS – AI-Based Ingredient Analysis and Safety System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AIIAS is an AI-powered ingredient analysis system designed to help users understand the potential risks associated with ingredients found in food and other consumer products.
 
-Currently, two official plugins are available:
+The system allows users to enter ingredients manually or upload an image containing an ingredient list. When an image is uploaded, OCR technology extracts the ingredient information automatically. The extracted ingredients are then cleaned, processed, matched, and analyzed using machine-learning techniques.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+> **Note:** AIIAS is an academic project intended for informational purposes. The results should not be considered professional medical, dietary, or health advice.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🔍 Ingredient analysis
+- 🤖 Machine-learning based ingredient risk prediction
+- 📷 Ingredient image upload
+- 🔤 OCR-based ingredient extraction
+- 🧹 Ingredient text cleaning and normalization
+- 🔎 Fuzzy ingredient matching
+- 📊 Risk analysis and results
+- ⚛️ React-based frontend
+- 🐍 FastAPI backend
+- 🧠 LightGBM machine-learning model
+- 📱 User-friendly interface
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🏗️ How AIIAS Works
+
+```text
+                     User
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+          ▼                         ▼
+   Manual Ingredient          Upload Ingredient
+       Input                       Image
+          │                         │
+          │                         ▼
+          │                    OCR Processing
+          │                         │
+          └────────────┬────────────┘
+                       ▼
+                Text Processing
+                       │
+                       ▼
+             Ingredient Parsing
+                       │
+                       ▼
+            Ingredient Matching
+                       │
+                       ▼
+          Machine Learning Model
+                       │
+                       ▼
+                Risk Analysis
+                       │
+                       ▼
+                   Results
+
+
+🛠️ Technologies Used
+Frontend
+    React.js
+    JavaScript
+    HTML5
+    CSS3
+    Tesseract OCR  
+Backend
+    Python
+    FastAPI
+    Uvicorn
+    REST API
+Machine Learning and Data Processing
+    LightGBM
+    Scikit-learn
+    Pandas
+    NumPy
+    RapidFuzz
+Development Tools
+    Visual Studio Code
+    Git
+    GitHub
+    
+*PRoject structure
+
+AIIAS/
+│
+├── backend/
+│   ├── model/
+│   │   └── ...
+│   ├── main.py
+│   └── ...
+│
+├── frontend/
+│   ├── public/
+│   └── src/
+│       ├── components/
+│       │   ├── IngredientAnalysisPage.jsx
+│       │   ├── IngredientInput.jsx
+│       │   ├── IngredientResults.jsx
+│       │   └── IngredientUpload.jsx
+│       │
+│       ├── utils/
+│       │   └── ingredientParser.js
+│       │
+│       ├── main.jsx
+│       └── ...
+│
+├── .gitignore
+├── README.md
+├── index.html
+├── package.json
+└── package-lock.json
