@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+lightgbm
+sentence-transformers
+numpy
+rapidfuzz
+joblib
+scikit-learn
